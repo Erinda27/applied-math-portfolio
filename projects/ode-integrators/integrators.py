@@ -50,7 +50,7 @@ def main():
             t = np.linspace(0, 1, n + 1)
             y = method(osc, [1.0, 0.0], t)[-1]
             errs.append(np.linalg.norm(y - [np.cos(1), -np.sin(1)]))
-        print(f"{name}: errors {np.round(errs, 8)}  observed order {np.log2(errs[1] / errs[2]):.2f}")
+        print(f"{name}: errors {", ".join(f"{e:.2e}" for e in errs)}  observed order {np.log2(errs[1] / errs[2]):.2f}")
 
     t = np.linspace(0, 200, 4001)
     energy = lambda y: 0.5 * (y[:, 0] ** 2 + y[:, 1] ** 2)

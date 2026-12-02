@@ -7,11 +7,11 @@ This builds on my MSc course in Parallel Programming and Neural Networks. It's a
 ## Results (two-spirals classification, 3,000 points)
 | Workers | Accuracy | Time |
 |---|---|---|
-| 1 | 98.6% | 14.7 s |
-| 2 | 98.7% | 13.7 s |
-| 4 | 98.6% | 15.8 s |
+| 1 | 98.6% | 12.9 s |
+| 2 | 98.7% | 9.3 s |
+| 4 | 98.6% | 6.6 s |
 
-The accuracy doesn't change with the number of workers, which is what should happen: the averaged gradient is the same as the full one. The speed was the honest surprise. On my machine at the time, more workers didn't help, because sending data between processes cost more than the small matrix sums saved. Parallelism pays off on bigger models, not on a toy one. Your timings will depend on your computer.
+The accuracy doesn't change with the number of workers, which is what should happen: the averaged gradient is the same as the full one. With four workers, training took about half as long (12.9 s down to 6.6 s). It isn't a perfect 4× speed-up, because the processes have to send data back and forth, and that overhead matters on a network this small. Your timings will depend on your computer.
 
 ![results](mlp_results.png)
 

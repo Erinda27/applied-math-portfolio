@@ -12,6 +12,11 @@ import matplotlib.pyplot as plt
 ALPHA, T_END = 1.0, 0.1
 
 
+def fmt(errs):
+    """Format a list of errors for printing."""
+    return ", ".join(f"{e:.2e}" for e in errs)
+
+
 def exact(x, t):
     return np.exp(-ALPHA * np.pi**2 * t) * np.sin(np.pi * x)
 
@@ -47,8 +52,8 @@ def main():
         x, u = crank_nicolson(nx, dx)                # dt = dx, unconditionally stable
         err_cn.append(np.max(np.abs(u - exact(x, T_END))))
     order = lambda e: np.log2(e[-2] / e[-1])
-    print(f"Explicit max error: {err_ex}  observed order in dx: {order(err_ex):.2f}")
-    print(f"Crank-Nicolson max error: {err_cn}  observed order: {order(err_cn):.2f}")
+    print(f"Explicit max error: {fmt(err_ex)}  observed order in dx: {order(err_ex):.2f}")
+    print(f"Crank-Nicolson max error: {fmt(err_cn)}  observed order: {order(err_cn):.2f}")
 
     x, u_bad, r = explicit(40, 0.6 / 40**2)            # r = 0.6 > 1/2 -> unstable
     print(f"Explicit with r={r:.2f}: max |u| = {np.max(np.abs(u_bad)):.2e} (instability)")

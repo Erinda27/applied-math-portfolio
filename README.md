@@ -1,6 +1,6 @@
 # Applied Math Portfolio — Erinda Simakaj
 
-**Live site: <https://erinda27.github.io/applied-math-portfolio/>**
+To see the website, run it on your computer (instructions under [The website](#the-website)).
 
 Hi, I'm Erinda. I studied Computer Mathematical Engineering at the University of Tirana (BSc and MSc), and more recently did an MSc in AI for Business at The University of Law in London.
 

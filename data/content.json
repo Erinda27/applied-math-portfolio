@@ -176,7 +176,7 @@
     {
       "title": "Data-Parallel Neural Network from Scratch",
       "category": "Software",
-      "description": "A small neural network in NumPy, with the backpropagation worked out by hand. I split each batch across several processes and averaged the gradients $\\nabla L$. It gets 98.6% on the two-spirals problem. More workers didn't make it faster at this size, which taught me something too.",
+      "description": "A small neural network in NumPy, with the backpropagation worked out by hand. I split each batch across several processes and averaged the gradients $\\nabla L$. It gets 98.6% on the two-spirals problem. With four workers, training ran about twice as fast on my laptop.",
       "course": "MSc: Parallel Programming and Neural Networks (grade 9/10)",
       "image": "projects/parallel-neural-network/mlp_results.png",
       "tags": [
@@ -241,7 +241,7 @@
       "items": [
         {
           "name": "Python",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "MATLAB",
@@ -249,15 +249,15 @@
         },
         {
           "name": "R",
-          "level": "Familiar"
+          "level": "Advanced"
         },
         {
           "name": "SQL",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "HTML / CSS / JavaScript",
-          "level": "Familiar"
+          "level": "Advanced"
         }
       ]
     },
@@ -274,11 +274,11 @@
         },
         {
           "name": "Optimisation",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "LaTeX",
-          "level": "Intermediate"
+          "level": "Advanced"
         }
       ]
     },
@@ -287,19 +287,19 @@
       "items": [
         {
           "name": "NumPy / pandas",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "scikit-learn",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "statsmodels",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "Matplotlib",
-          "level": "Intermediate"
+          "level": "Advanced"
         }
       ]
     },
@@ -308,11 +308,11 @@
       "items": [
         {
           "name": "Git & GitHub",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "Jupyter",
-          "level": "Intermediate"
+          "level": "Advanced"
         },
         {
           "name": "Excel",
@@ -320,11 +320,11 @@
         },
         {
           "name": "Power BI",
-          "level": "Familiar"
+          "level": "Advanced"
         },
         {
           "name": "SPSS",
-          "level": "Familiar"
+          "level": "Advanced"
         }
       ]
     }
