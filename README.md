@@ -1,6 +1,6 @@
 # Applied Math Portfolio — Erinda Simakaj
 
-**Live site: <https://erinda27.github.io/>**
+**Live site: <https://erinda27.github.io/applied-math-portfolio/>**
 
 I hold a BSc and an MSc in Computer Mathematical Engineering (University of Tirana) and an MSc in Artificial Intelligence for Business (The University of Law Business School, London). This repository has my portfolio website and four runnable applied-mathematics projects. Each one checks its numerical results against theory.
 

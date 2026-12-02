@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteUrl": "https://erinda27.github.io/",
+    "siteUrl": "https://erinda27.github.io/applied-math-portfolio/",
     "lastUpdated": "2026-12-02",
     "description": "Applied Math Portfolio of Erinda Simakaj: numerical PDEs, ODE integrators, time-series forecasting and neural networks, built on an MSc & BSc in Computer Mathematical Engineering and an MSc in AI for Business.",
     "siteName": "Applied Math Portfolio"
@@ -154,7 +154,7 @@
         "PDEs",
         "Stability analysis"
       ],
-      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/heat-equation",
+      "repo": "https://github.com/Erinda27/applied-math-portfolio/tree/main/projects/heat-equation",
       "demo": ""
     },
     {
@@ -169,7 +169,7 @@
         "Statistics",
         "Forecasting"
       ],
-      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/time-series-forecasting",
+      "repo": "https://github.com/Erinda27/applied-math-portfolio/tree/main/projects/time-series-forecasting",
       "demo": ""
     },
     {
@@ -184,7 +184,7 @@
         "Multiprocessing",
         "Deep learning"
       ],
-      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/parallel-neural-network",
+      "repo": "https://github.com/Erinda27/applied-math-portfolio/tree/main/projects/parallel-neural-network",
       "demo": ""
     },
     {
@@ -199,7 +199,7 @@
         "Numerical analysis",
         "Modelling"
       ],
-      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/ode-integrators",
+      "repo": "https://github.com/Erinda27/applied-math-portfolio/tree/main/projects/ode-integrators",
       "demo": ""
     },
     {
