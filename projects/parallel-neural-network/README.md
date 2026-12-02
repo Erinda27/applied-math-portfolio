@@ -2,7 +2,7 @@
 
 **Course:** Parallel Programming and Neural Networks (MSc, grade 9/10)
 
-A 2–64–64–1 multilayer perceptron with tanh hidden layers and a sigmoid output, written with NumPy only. Backpropagation is derived by hand. Each training step splits the batch across worker processes, each worker computes $\nabla L$ on its shard, and the gradients are averaged before the update $w \leftarrow w - \eta \nabla L(w)$. This is synchronous data-parallel training.
+This builds on my MSc course in Parallel Programming and Neural Networks. It's a small network (2–64–64–1) in NumPy only, with the backpropagation written out by hand, no PyTorch. At each step I split the batch between worker processes. Each one computes the gradient $\nabla L$ on its part, then I average them and update $w \leftarrow w - \eta \nabla L(w)$.
 
 ## Results (two-spirals classification, 3,000 points)
 | Workers | Accuracy | Time |
@@ -11,7 +11,7 @@ A 2–64–64–1 multilayer perceptron with tanh hidden layers and a sigmoid ou
 | 2 | 98.7% | 13.7 s |
 | 4 | 98.6% | 15.8 s |
 
-Accuracy is the same for every worker count, which confirms that averaging the shard gradients gives exactly the full-batch gradient. Timings depend on the hardware. On the machine above there is no speed-up at this size because process communication costs more than the small matrix products. That is a useful practical lesson about when parallelism pays off (Amdahl's law). Larger models or batches are where it helps.
+The accuracy doesn't change with the number of workers, which is what should happen: the averaged gradient is the same as the full one. The speed was the honest surprise. On my machine at the time, more workers didn't help, because sending data between processes cost more than the small matrix sums saved. Parallelism pays off on bigger models, not on a toy one. Your timings will depend on your computer.
 
 ![results](mlp_results.png)
 

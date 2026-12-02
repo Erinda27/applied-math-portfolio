@@ -2,13 +2,13 @@
 
 **Courses:** Time Series and Applications · Statistics and Random Processes (MSc) · Data Analysis and Regression · Introduction to Econometrics (BSc)
 
-An AR($p$) model is fitted by least squares, $y_t = c + \sum_{k=1}^{p}\phi_k y_{t-k} + \varepsilon_t$, after removing a period-12 seasonal mean. The order is chosen by BIC and the residuals are checked with the Ljung–Box test. The model is then evaluated on a 24-step held-out forecast.
+I wanted to build a forecast without a library doing the work for me. I take out the monthly seasonal pattern, fit $y_t = c + \sum_{k=1}^{p}\phi_k y_{t-k} + \varepsilon_t$ by least squares, let BIC choose $p$, and check the leftovers with the Ljung–Box test. Then I forecast 24 steps I kept hidden from the model.
 
 ## Results (synthetic series with a known AR(2) structure)
 - BIC recovers the true order, $p = 2$.
-- Ljung–Box p-value of 0.56, so there is no remaining autocorrelation in the residuals.
+- Ljung–Box p-value 0.56: nothing obvious left in the residuals.
 - Test RMSE is **1.00**, against **3.45** for a seasonal-naive baseline.
-- The fitted coefficients (0.74, −0.44) differ from the true values (0.6, −0.3) because removing the seasonal component adds bias. Fitting both at once with SARIMA is the natural next step.
+- The coefficients came out at 0.74 and −0.44, not the true 0.6 and −0.3. Taking the seasonality out first biases them a bit. Next time I'd fit both together with SARIMA.
 
 ![results](forecast_results.png)
 

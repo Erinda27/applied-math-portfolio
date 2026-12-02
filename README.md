@@ -2,7 +2,9 @@
 
 **Live site: <https://erinda27.github.io/applied-math-portfolio/>**
 
-I hold a BSc and an MSc in Computer Mathematical Engineering (University of Tirana) and an MSc in Artificial Intelligence for Business (The University of Law Business School, London). This repository has my portfolio website and four runnable applied-mathematics projects. Each one checks its numerical results against theory.
+Hi, I'm Erinda. I studied Computer Mathematical Engineering at the University of Tirana (BSc and MSc), and more recently did an MSc in AI for Business at The University of Law in London.
+
+This repo has my portfolio site and four small maths projects I wrote in Python. In each one I check the code against the theory, because a numerical method you haven't tested is just a guess.
 
 ![Portfolio preview](assets/og-image.png)
 
@@ -28,11 +30,11 @@ pip install -r projects/requirements.txt
 cd projects/heat-equation && python heat.py
 ```
 
-Each script prints its convergence or accuracy figures and saves the results plot next to itself.
+Each script prints its numbers and saves its plot in the same folder.
 
 ## The website
 
-The site is plain HTML, CSS and JavaScript with no build step. All its text comes from [`data/content.json`](data/content.json). The hero background integrates the Lotka–Volterra system with RK4 live in the browser ([`js/hero-field.js`](js/hero-field.js)). Inline maths is rendered with KaTeX. The site has light and dark themes and also prints as a clean CV.
+Plain HTML, CSS and JavaScript, nothing to build. The text lives in [`data/content.json`](data/content.json). The moving lines at the top are the predator–prey equations, solved with RK4 as the page runs ([`js/hero-field.js`](js/hero-field.js)). There's a dark mode, and if you print the page you get something close to a CV.
 
 To preview it locally:
 
@@ -40,7 +42,7 @@ To preview it locally:
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
-Every push to `main` deploys to GitHub Pages through [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+Pushing to `main` publishes it through [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
 
 ## Contact
 

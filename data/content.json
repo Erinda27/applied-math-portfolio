@@ -2,13 +2,13 @@
   "meta": {
     "siteUrl": "https://erinda27.github.io/applied-math-portfolio/",
     "lastUpdated": "2026-12-02",
-    "description": "Applied Math Portfolio of Erinda Simakaj: numerical PDEs, ODE integrators, time-series forecasting and neural networks, built on an MSc & BSc in Computer Mathematical Engineering and an MSc in AI for Business.",
+    "description": "Erinda Simakaj's portfolio: numerical methods, time series and neural networks, from a maths engineering degree in Tirana and an MSc in AI for Business in London.",
     "siteName": "Applied Math Portfolio"
   },
   "person": {
     "name": "Erinda Simakaj",
     "title": "MSc & BSc in Computer Mathematical Engineering · MSc in AI for Business",
-    "summary": "Applied mathematician: I turn numerical analysis, statistics and machine learning into working, verified code, and use it to create practical business value.",
+    "summary": "I studied maths engineering in Tirana and AI for business in London. I like writing the code myself, checking it against the theory, and then asking what the numbers mean for a real decision.",
     "location": "London, United Kingdom",
     "email": "erindasimaku@gmail.com",
     "links": {
@@ -19,15 +19,16 @@
   },
   "about": {
     "bio": [
-      "I trained as a mathematical engineer at the University of Tirana, completing both a Bachelor's and a Master of Science in Computer Mathematical Engineering. My studies combined rigorous mathematics — analysis, linear algebra, probability, numerical methods for differential equations — with programming, optimisation and data analysis.",
-      "I then completed an MSc in Artificial Intelligence for Business at The University of Law Business School in London, with Distinctions in Data and Decision Making and Global Business Strategy. There I focused on turning public economic data into evidence and clear recommendations, and on how AI adoption creates measurable value in organisations. I am looking for roles in AI adoption and business transformation, as well as PhD opportunities."
+      "I did my Bachelor's and Master's in Computer Mathematical Engineering at the University of Tirana. It was a demanding mix: analysis, linear algebra, probability and numerical methods on one side, programming and data on the other. My best mark was 9/10 in Parallel Programming and Neural Networks.",
+      "Years later, while working in London, I went back to study. I did an MSc in Artificial Intelligence for Business at The University of Law, and got Distinctions in Data and Decision Making and in Global Business Strategy. My project used ten years of ONS and Bank of England data, and the most interesting result was a correlation that flipped sign once I split the data by period.",
+      "Now I'm looking for work in AI adoption and business change, and I'm also applying for PhDs."
     ],
     "interests": [
-      "AI adoption and business transformation",
-      "Numerical methods and scientific computing",
-      "Time series analysis and forecasting",
-      "Neural networks and parallel computing",
-      "Optimisation and operational research"
+      "AI in real businesses",
+      "Numerical methods",
+      "Time series and forecasting",
+      "Neural networks",
+      "Optimisation"
     ]
   },
   "education": [
@@ -38,7 +39,7 @@
       "grade": "Distinctions in Data and Decision Making and Global Business Strategy",
       "thesis": {
         "title": "Retail Demand & Credit Analysis (MSc project, Distinction)",
-        "abstract": "Merged ten years of ONS retail sales and Bank of England credit data (120 matched months). A pooled correlation (r = −0.569) reversed within periods, so a single buying rule was rejected. An OLS model with HAC errors (adj. R² 0.88) was tested on a 24-month out-of-sample window, and the results were turned into stock and promotion actions for six categories."
+        "abstract": "I matched ten years of ONS retail sales with Bank of England credit data (120 months). Pooled together, the two moved in opposite directions (r = −0.569). Within each period that relationship reversed, so I didn't recommend a single buying rule. I then fitted a regression (adj. R² 0.88), tested it on 24 months it hadn't seen, and turned the results into stock and promotion advice for six product categories."
       },
       "courses": [
         "Data and Decision Making",
@@ -145,7 +146,7 @@
     {
       "title": "Heat Equation: Explicit vs Crank–Nicolson",
       "category": "Mathematics",
-      "description": "Finite-difference solvers for $u_t=\\alpha u_{xx}$ checked against the exact solution. Both schemes show second-order convergence, and the explicit scheme blows up once $\\alpha\\Delta t/\\Delta x^2>\\tfrac12$, as stability theory predicts.",
+      "description": "I solved $u_t=\\alpha u_{xx}$ two ways and compared both with the exact answer. Both are second-order accurate. The fun part is pushing the explicit method past $\\alpha\\Delta t/\\Delta x^2=\\tfrac12$ and watching it blow up, exactly as the theory says it should.",
       "course": "MSc: Numerical Methods for PDEs; Numerical Analysis and MATLAB",
       "image": "projects/heat-equation/heat_results.png",
       "tags": [
@@ -160,7 +161,7 @@
     {
       "title": "Time Series Forecasting from First Principles",
       "category": "Data/ML",
-      "description": "Least-squares AR$(p)$ with BIC order selection and a Ljung–Box residual test. It recovers the true order $p=2$ and beats a seasonal-naive baseline on a 24-step forecast (RMSE 1.00 vs 3.45).",
+      "description": "I built an AR$(p)$ model with plain least squares instead of a library. BIC picked the right order ($p=2$), the residuals passed the Ljung–Box test, and the forecast error was 1.00 against 3.45 for the simple seasonal guess.",
       "course": "MSc: Time Series and Applications · BSc: Introduction to Econometrics",
       "image": "projects/time-series-forecasting/forecast_results.png",
       "tags": [
@@ -175,7 +176,7 @@
     {
       "title": "Data-Parallel Neural Network from Scratch",
       "category": "Software",
-      "description": "An MLP with hand-derived backpropagation, where gradients $\\nabla L$ are computed on data shards in parallel processes and averaged. It reaches 98.6% accuracy on two spirals, with a measured analysis of when parallelism pays off.",
+      "description": "A small neural network in NumPy, with the backpropagation worked out by hand. I split each batch across several processes and averaged the gradients $\\nabla L$. It gets 98.6% on the two-spirals problem. More workers didn't make it faster at this size, which taught me something too.",
       "course": "MSc: Parallel Programming and Neural Networks (grade 9/10)",
       "image": "projects/parallel-neural-network/mlp_results.png",
       "tags": [
@@ -190,7 +191,7 @@
     {
       "title": "ODE Integrators and Long-Time Behaviour",
       "category": "Mathematics",
-      "description": "Euler, RK4 and symplectic Verlet methods. The observed orders of 1 and 4 match theory, Verlet keeps the energy error bounded, and the methods are applied to the Lotka–Volterra predator–prey model.",
+      "description": "Euler, RK4 and Verlet side by side. The errors shrink at the rates the textbook promises (order 1 and order 4). Over a long run Verlet keeps the energy steady while RK4 slowly drifts. I also used them on the predator–prey model behind the animation at the top of this page.",
       "course": "MSc: Numerical Integration of ODEs · BSc: Integration Methods for Differential Equations",
       "image": "projects/ode-integrators/ode_results.png",
       "tags": [
@@ -205,7 +206,7 @@
     {
       "title": "Retail Demand & Credit Analysis",
       "category": "Data/ML",
-      "description": "MSc project (Distinction) on ten years of ONS and Bank of England data. Lagged features, Pearson/Spearman correlations by period and OLS with HAC errors (adj. $R^2=0.88$); a 24-month out-of-sample test gave directional accuracy of 66.7–79.2%.",
+      "description": "My MSc project. I cleaned and joined ten years of ONS and Bank of England data, looked at correlations period by period, and fitted a regression (adj. $R^2=0.88$). On 24 months of unseen data it called the direction right 67–79% of the time.",
       "course": "MSc AI for Business: Data and Decision Making",
       "image": "",
       "tags": [
@@ -220,7 +221,7 @@
     {
       "title": "Data and Decision Making Coursework",
       "category": "Data/ML",
-      "description": "Notebooks from my MSc module: an HR employee-turnover analysis and an NLP study of social media text, in Python on Google Colab.",
+      "description": "Two notebooks from my MSc: why employees leave a company (HR data), and what people say on social media (text analysis). Both in Python on Google Colab.",
       "course": "MSc AI for Business: Data and Decision Making (Distinction)",
       "image": "",
       "tags": [
