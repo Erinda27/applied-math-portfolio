@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "siteUrl": "https://erinda27.github.io/",
+    "lastUpdated": "2026-12-02",
+    "description": "Applied Math Portfolio of Erinda Simakaj: numerical PDEs, ODE integrators, time-series forecasting and neural networks, built on an MSc & BSc in Computer Mathematical Engineering and an MSc in AI for Business.",
+    "siteName": "Applied Math Portfolio"
+  },
+  "person": {
+    "name": "Erinda Simakaj",
+    "title": "MSc & BSc in Computer Mathematical Engineering · MSc in AI for Business",
+    "summary": "Applied mathematician: I turn numerical analysis, statistics and machine learning into working, verified code, and use it to create practical business value.",
+    "location": "London, United Kingdom",
+    "email": "erindasimaku@gmail.com",
+    "links": {
+      "github": "https://github.com/Erinda27",
+      "linkedin": "https://www.linkedin.com/in/erinda-simakaj-69801654",
+      "cv": ""
+    }
+  },
+  "about": {
+    "bio": [
+      "I trained as a mathematical engineer at the University of Tirana, completing both a Bachelor's and a Master of Science in Computer Mathematical Engineering. My studies combined rigorous mathematics — analysis, linear algebra, probability, numerical methods for differential equations — with programming, optimisation and data analysis.",
+      "I then completed an MSc in Artificial Intelligence for Business at The University of Law Business School in London, with Distinctions in Data and Decision Making and Global Business Strategy. There I focused on turning public economic data into evidence and clear recommendations, and on how AI adoption creates measurable value in organisations. I am looking for roles in AI adoption and business transformation, as well as PhD opportunities."
+    ],
+    "interests": [
+      "AI adoption and business transformation",
+      "Numerical methods and scientific computing",
+      "Time series analysis and forecasting",
+      "Neural networks and parallel computing",
+      "Optimisation and operational research"
+    ]
+  },
+  "education": [
+    {
+      "degree": "MSc Artificial Intelligence for Business",
+      "institution": "The University of Law Business School, London",
+      "years": "2025 – 2026",
+      "grade": "Distinctions in Data and Decision Making and Global Business Strategy",
+      "thesis": {
+        "title": "Retail Demand & Credit Analysis (MSc project, Distinction)",
+        "abstract": "Merged ten years of ONS retail sales and Bank of England credit data (120 matched months). A pooled correlation (r = −0.569) reversed within periods, so a single buying rule was rejected. An OLS model with HAC errors (adj. R² 0.88) was tested on a 24-month out-of-sample window, and the results were turned into stock and promotion actions for six categories."
+      },
+      "courses": [
+        "Data and Decision Making",
+        "Global Business Strategy",
+        "Project Management (Digital Adoption Pilot Plan)"
+      ]
+    },
+    {
+      "degree": "Master of Science in Computer Mathematical Engineering",
+      "institution": "University of Tirana, Faculty of Natural Sciences",
+      "years": "2012 – 2014",
+      "grade": "",
+      "thesis": {
+        "title": "",
+        "abstract": ""
+      },
+      "courses": [
+        "Parallel Programming and Neural Networks (9/10)",
+        "Numerical Integration of ODEs and Models for Applications",
+        "Time Series and Applications",
+        "Interpolation and Approximation",
+        "Statistics and Random Processes",
+        "Numerical Analysis and MATLAB",
+        "Optimisation",
+        "Introduction to Cryptography and Coding Theory"
+      ]
+    },
+    {
+      "degree": "BSc (Hons) Computer Mathematical Engineering",
+      "institution": "University of Tirana, Faculty of Natural Sciences",
+      "years": "2009 – 2012",
+      "grade": "",
+      "thesis": {
+        "title": "",
+        "abstract": ""
+      },
+      "courses": [
+        "Mathematical Analysis I–IV",
+        "Linear Algebra I–II",
+        "Algorithmics",
+        "Numerical Matrix Analysis",
+        "Methods of Numerical Analysis",
+        "Probability",
+        "Databases",
+        "Introduction to Econometrics"
+      ]
+    }
+  ],
+  "coursework": [
+    {
+      "area": "Mathematics",
+      "courses": [
+        "Mathematical Analysis I–IV",
+        "Linear Algebra I–II",
+        "Geometry",
+        "Introduction to Mathematical Reasoning",
+        "Integration Methods for Differential Equations",
+        "Probability",
+        "Statistics and Random Processes",
+        "Random Processes",
+        "Interpolation and Approximation",
+        "Introduction to Cryptography and Coding Theory",
+        "Financial Mathematics",
+        "Graphs and Networks"
+      ]
+    },
+    {
+      "area": "Computer Science",
+      "courses": [
+        "Computer Science Fundamentals",
+        "Programming I",
+        "Data Structures",
+        "Algorithmics",
+        "Databases",
+        "Operating Systems",
+        "Internet Programming",
+        "Data Communication",
+        "Infographics",
+        "Parallel Programming and Neural Networks",
+        "Quantitative Methods and Complementary Computing"
+      ]
+    },
+    {
+      "area": "Engineering / Applied",
+      "courses": [
+        "Numerical Analysis and MATLAB",
+        "Numerical Matrix Analysis",
+        "Methods of Numerical Analysis",
+        "Numerical Simulation",
+        "Numerical Methods for PDEs",
+        "Numerical Integration of ODEs and Models for Applications",
+        "Operational Research",
+        "Optimisation",
+        "Introduction to Optimisation",
+        "Time Series and Applications",
+        "Data Analysis and Regression",
+        "Introduction to Econometrics",
+        "Physics I–II",
+        "Economics"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Heat Equation: Explicit vs Crank–Nicolson",
+      "category": "Mathematics",
+      "description": "Finite-difference solvers for $u_t=\\alpha u_{xx}$ checked against the exact solution. Both schemes show second-order convergence, and the explicit scheme blows up once $\\alpha\\Delta t/\\Delta x^2>\\tfrac12$, as stability theory predicts.",
+      "course": "MSc: Numerical Methods for PDEs; Numerical Analysis and MATLAB",
+      "image": "projects/heat-equation/heat_results.png",
+      "tags": [
+        "Python",
+        "NumPy",
+        "PDEs",
+        "Stability analysis"
+      ],
+      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/heat-equation",
+      "demo": ""
+    },
+    {
+      "title": "Time Series Forecasting from First Principles",
+      "category": "Data/ML",
+      "description": "Least-squares AR$(p)$ with BIC order selection and a Ljung–Box residual test. It recovers the true order $p=2$ and beats a seasonal-naive baseline on a 24-step forecast (RMSE 1.00 vs 3.45).",
+      "course": "MSc: Time Series and Applications · BSc: Introduction to Econometrics",
+      "image": "projects/time-series-forecasting/forecast_results.png",
+      "tags": [
+        "Python",
+        "SciPy",
+        "Statistics",
+        "Forecasting"
+      ],
+      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/time-series-forecasting",
+      "demo": ""
+    },
+    {
+      "title": "Data-Parallel Neural Network from Scratch",
+      "category": "Software",
+      "description": "An MLP with hand-derived backpropagation, where gradients $\\nabla L$ are computed on data shards in parallel processes and averaged. It reaches 98.6% accuracy on two spirals, with a measured analysis of when parallelism pays off.",
+      "course": "MSc: Parallel Programming and Neural Networks (grade 9/10)",
+      "image": "projects/parallel-neural-network/mlp_results.png",
+      "tags": [
+        "Python",
+        "NumPy",
+        "Multiprocessing",
+        "Deep learning"
+      ],
+      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/parallel-neural-network",
+      "demo": ""
+    },
+    {
+      "title": "ODE Integrators and Long-Time Behaviour",
+      "category": "Mathematics",
+      "description": "Euler, RK4 and symplectic Verlet methods. The observed orders of 1 and 4 match theory, Verlet keeps the energy error bounded, and the methods are applied to the Lotka–Volterra predator–prey model.",
+      "course": "MSc: Numerical Integration of ODEs · BSc: Integration Methods for Differential Equations",
+      "image": "projects/ode-integrators/ode_results.png",
+      "tags": [
+        "Python",
+        "ODEs",
+        "Numerical analysis",
+        "Modelling"
+      ],
+      "repo": "https://github.com/Erinda27/Erinda27.github.io/tree/main/projects/ode-integrators",
+      "demo": ""
+    },
+    {
+      "title": "Retail Demand & Credit Analysis",
+      "category": "Data/ML",
+      "description": "MSc project (Distinction) on ten years of ONS and Bank of England data. Lagged features, Pearson/Spearman correlations by period and OLS with HAC errors (adj. $R^2=0.88$); a 24-month out-of-sample test gave directional accuracy of 66.7–79.2%.",
+      "course": "MSc AI for Business: Data and Decision Making",
+      "image": "",
+      "tags": [
+        "Python",
+        "statsmodels",
+        "Econometrics",
+        "Google Colab"
+      ],
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "title": "Data and Decision Making Coursework",
+      "category": "Data/ML",
+      "description": "Notebooks from my MSc module: an HR employee-turnover analysis and an NLP study of social media text, in Python on Google Colab.",
+      "course": "MSc AI for Business: Data and Decision Making (Distinction)",
+      "image": "",
+      "tags": [
+        "Python",
+        "pandas",
+        "NLP",
+        "Colab"
+      ],
+      "repo": "https://github.com/Erinda27/Data-and-Decision-making-",
+      "demo": ""
+    }
+  ],
+  "theses": [],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        {
+          "name": "Python",
+          "level": "Intermediate"
+        },
+        {
+          "name": "MATLAB",
+          "level": "Advanced"
+        },
+        {
+          "name": "R",
+          "level": "Familiar"
+        },
+        {
+          "name": "SQL",
+          "level": "Intermediate"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "level": "Familiar"
+        }
+      ]
+    },
+    {
+      "group": "Math / Scientific tools",
+      "items": [
+        {
+          "name": "Numerical analysis",
+          "level": "Advanced"
+        },
+        {
+          "name": "Statistics & time series",
+          "level": "Advanced"
+        },
+        {
+          "name": "Optimisation",
+          "level": "Intermediate"
+        },
+        {
+          "name": "LaTeX",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "group": "Frameworks",
+      "items": [
+        {
+          "name": "NumPy / pandas",
+          "level": "Intermediate"
+        },
+        {
+          "name": "scikit-learn",
+          "level": "Intermediate"
+        },
+        {
+          "name": "statsmodels",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Matplotlib",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        {
+          "name": "Git & GitHub",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Jupyter",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Excel",
+          "level": "Advanced"
+        },
+        {
+          "name": "Power BI",
+          "level": "Familiar"
+        },
+        {
+          "name": "SPSS",
+          "level": "Familiar"
+        }
+      ]
+    }
+  ],
+  "spokenLanguages": [
+    "Albanian (native)",
+    "English (fluent)",
+    "Italian (fluent)"
+  ]
+}
