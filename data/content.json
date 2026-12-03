@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteUrl": "https://erinda27.github.io/applied-math-portfolio/",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-03",
     "description": "Erinda Simakaj's portfolio: numerical methods, time series and neural networks, from a maths engineering degree in Tirana and an MSc in AI for Business in London.",
     "siteName": "Applied Math Portfolio"
   },
@@ -21,14 +21,14 @@
     "bio": [
       "I did my Bachelor's and Master's in Computer Mathematical Engineering at the University of Tirana. It was a demanding mix: analysis, linear algebra, probability and numerical methods on one side, programming and data on the other. My best mark was 9/10 in Parallel Programming and Neural Networks.",
       "Years later, while working in London, I went back to study. I did an MSc in Artificial Intelligence for Business at The University of Law, and got Distinctions in Data and Decision Making and in Global Business Strategy. My project used ten years of ONS and Bank of England data, and the most interesting result was a correlation that flipped sign once I split the data by period.",
-      "Now I'm looking for work in AI adoption and business change, and I'm also applying for PhDs."
+      "I'm now looking for a PhD position in applied mathematics, or a role where I can work on AI and data in a real organisation."
     ],
     "interests": [
-      "AI in real businesses",
-      "Numerical methods",
-      "Time series and forecasting",
-      "Neural networks",
-      "Optimisation"
+      "Stability of numerical schemes for PDEs",
+      "Structure-preserving (symplectic) integrators",
+      "Uncertainty in forecasting",
+      "Parallel and scientific machine learning",
+      "AI adoption in organisations"
     ]
   },
   "education": [
@@ -144,14 +144,14 @@
   ],
   "projects": [
     {
-      "title": "Heat Equation: Explicit vs Crank–Nicolson",
+      "title": "Heat Equation: Stability, Convergence and Rough Data",
       "category": "Mathematics",
-      "description": "I solved $u_t=\\alpha u_{xx}$ two ways and compared both with the exact answer. Both are second-order accurate. The fun part is pushing the explicit method past $\\alpha\\Delta t/\\Delta x^2=\\tfrac12$ and watching it blow up, exactly as the theory says it should.",
+      "description": "Von Neumann analysis predicts that FTCS at $r=0.6$ grows by a factor of 1.3963 per step, and the run grows by exactly that. Crank–Nicolson is unconditionally stable, but its amplification factor tends to $-1$ for stiff modes, so a step in the data leaves spikes. Rannacher start-up removes them and cuts the error 68×.",
       "course": "MSc: Numerical Methods for PDEs; Numerical Analysis and MATLAB",
       "image": "projects/heat-equation/heat_results.png",
       "tags": [
         "Python",
-        "NumPy",
+        "SciPy",
         "PDEs",
         "Stability analysis"
       ],
@@ -159,15 +159,15 @@
       "demo": ""
     },
     {
-      "title": "Time Series Forecasting from First Principles",
+      "title": "Seasonal Forecasting with Calibrated Uncertainty",
       "category": "Data/ML",
-      "description": "I built an AR$(p)$ model with plain least squares instead of a library. BIC picked the right order ($p=2$), the residuals passed the Ljung–Box test, and the forecast error was 1.00 against 3.45 for the simple seasonal guess.",
+      "description": "A seasonal AR model fitted by one OLS regression, with BIC order selection, confidence intervals and prediction intervals from the MA($\\infty$) weights. Over 500 simulated series the 95% intervals cover 94.6% of outcomes. Forecast error is 30% below the seasonal-naive baseline, after I found and fixed a bug that had made the baseline look worse.",
       "course": "MSc: Time Series and Applications · BSc: Introduction to Econometrics",
       "image": "projects/time-series-forecasting/forecast_results.png",
       "tags": [
         "Python",
-        "SciPy",
         "Statistics",
+        "Monte Carlo",
         "Forecasting"
       ],
       "repo": "https://github.com/Erinda27/applied-math-portfolio/tree/main/projects/time-series-forecasting",
@@ -176,7 +176,7 @@
     {
       "title": "Data-Parallel Neural Network from Scratch",
       "category": "Software",
-      "description": "A small neural network in NumPy, with the backpropagation worked out by hand. I split each batch across several processes and averaged the gradients $\\nabla L$. It gets 98.6% on the two-spirals problem. With four workers, training ran about twice as fast on my laptop.",
+      "description": "Hand-derived backpropagation that matches finite differences to $10^{-11}$, and serial and parallel training that give the same weights. Shard gradients must be weighted by shard size: the plain mean is off by $10^{-3}$ with unequal shards. 98.6% accuracy on held-out data, and about 2× faster on 4 cores.",
       "course": "MSc: Parallel Programming and Neural Networks (grade 9/10)",
       "image": "projects/parallel-neural-network/mlp_results.png",
       "tags": [
@@ -189,16 +189,16 @@
       "demo": ""
     },
     {
-      "title": "ODE Integrators and Long-Time Behaviour",
+      "title": "ODE Integrators: Accuracy Versus Long-Time Structure",
       "category": "Mathematics",
-      "description": "Euler, RK4 and Verlet side by side. The errors shrink at the rates the textbook promises (order 1 and order 4). Over a long run Verlet keeps the energy steady while RK4 slowly drifts. I also used them on the predator–prey model behind the animation at the top of this page.",
+      "description": "Velocity Verlet doesn't conserve the energy, but it conserves the shadow energy $H_h=\\tfrac12((1-h^2/4)x^2+v^2)$ exactly (error below $10^{-14}$). On Lotka–Volterra, written as a Hamiltonian system in log variables, RK4 is more accurate until $t\\approx7{,}500$; after that its drift loses to Verlet's bounded error.",
       "course": "MSc: Numerical Integration of ODEs · BSc: Integration Methods for Differential Equations",
       "image": "projects/ode-integrators/ode_results.png",
       "tags": [
         "Python",
         "ODEs",
-        "Numerical analysis",
-        "Modelling"
+        "Geometric integration",
+        "Backward error analysis"
       ],
       "repo": "https://github.com/Erinda27/applied-math-portfolio/tree/main/projects/ode-integrators",
       "demo": ""
@@ -333,5 +333,23 @@
     "Albanian (native)",
     "English (fluent)",
     "Italian (fluent)"
+  ],
+  "highlights": [
+    {
+      "value": "1.3963",
+      "label": "Blow-up rate of an unstable scheme, measured and predicted by von Neumann analysis"
+    },
+    {
+      "value": "68×",
+      "label": "Smaller error on rough data with Rannacher start-up"
+    },
+    {
+      "value": "<10⁻¹⁴",
+      "label": "Error in Verlet's conserved shadow energy over 20,000 steps"
+    },
+    {
+      "value": "94.6%",
+      "label": "Coverage of my 95% forecast intervals across 500 simulations"
+    }
   ]
 }

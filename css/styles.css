@@ -251,3 +251,21 @@ a:hover { text-decoration-thickness: 2px; }
   .hero h1 { color: #000; background: none; }
   .js-reveal .section { opacity: 1 !important; transform: none !important; }
 }
+
+/* Key results strip */
+.highlights {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem;
+  margin: 1.75rem 0 0; max-width: 46rem;
+}
+@media (min-width: 768px) { .highlights { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.highlight {
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  border: 1px solid var(--border); border-radius: var(--radius);
+  padding: .75rem .9rem; backdrop-filter: blur(4px);
+}
+.highlight dt {
+  font-family: var(--font-serif); font-size: 1.55rem; font-weight: 700;
+  color: var(--accent); line-height: 1.1; font-variant-numeric: tabular-nums;
+}
+.highlight dd { margin: .3rem 0 0; font-size: .78rem; line-height: 1.35; color: var(--muted); }
+@media print { .highlights { grid-template-columns: repeat(4, 1fr); } .highlight { border: 0; padding: 0; } }

@@ -4,31 +4,33 @@ To see the website, run it on your computer (instructions under [The website](#t
 
 Hi, I'm Erinda. I studied Computer Mathematical Engineering at the University of Tirana (BSc and MSc), and more recently did an MSc in AI for Business at The University of Law in London.
 
-This repo has my portfolio site and four small maths projects I wrote in Python. In each one I check the code against the theory, because a numerical method you haven't tested is just a guess.
+This repo has my portfolio site and four applied-maths projects in Python. My rule for each one: the code has to reproduce what the theory predicts, and when it doesn't, I find out why. Two of the most useful results here came from catching my own mistakes. They are written up in the time-series project.
 
 ![Portfolio preview](assets/og-image.png)
 
 ## Projects
 
-| Project | What it shows | Key result |
+| Project | The question | Main result |
 |---|---|---|
-| [Heat equation](projects/heat-equation) | Explicit (FTCS) and Crank–Nicolson finite differences for $u_t=\alpha u_{xx}$ | Both are second-order. FTCS blows up when $r>\tfrac12$, as von Neumann analysis predicts |
-| [ODE integrators](projects/ode-integrators) | Euler, RK4 and symplectic Verlet, applied to Lotka–Volterra | Observed orders 1.01 and 4.00. Verlet keeps the energy error bounded |
-| [Time series forecasting](projects/time-series-forecasting) | Least-squares AR($p$), BIC order selection, Ljung–Box test | Recovers $p=2$. RMSE 1.00 against 3.45 for a seasonal-naive baseline |
-| [Data-parallel neural network](projects/parallel-neural-network) | An MLP with hand-derived backprop and gradients averaged across processes | 98.6% accuracy on two spirals, the same for any number of workers |
+| [Heat equation](projects/heat-equation) | Does von Neumann analysis predict *how fast* an unstable scheme fails, and where does Crank–Nicolson break down? | Measured blow-up rate 1.3963 vs predicted 1.3963. On step data, Rannacher start-up cuts the Crank–Nicolson error 68× |
+| [ODE integrators](projects/ode-integrators) | Accuracy or structure: which matters over long runs? | Verlet conserves a shadow energy to within $10^{-14}$. On Lotka–Volterra, RK4 wins until $t \approx 7{,}500$, then Verlet does |
+| [Time series](projects/time-series-forecasting) | Can the forecast's uncertainty be trusted? | 95% intervals cover 94.6% of outcomes over 500 simulated series. Forecast error 30% below the seasonal-naive baseline |
+| [Parallel neural network](projects/parallel-neural-network) | Is each piece of a hand-written, data-parallel network provably correct? | Backprop matches finite differences to $10^{-11}$. Weighted shard averaging is exact; the naive mean is off by $10^{-3}$ |
 
 <p align="center">
-  <img src="projects/heat-equation/heat_results.png" width="49%" alt="Heat equation results">
-  <img src="projects/ode-integrators/ode_results.png" width="49%" alt="ODE integrator results">
+  <img src="projects/heat-equation/heat_results.png" width="100%" alt="Heat equation results">
 </p>
 
-### Run the projects
+### Run the projects and tests
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r projects/requirements.txt
+pytest projects/tests -q            # 13 tests, about 2 seconds
 cd projects/heat-equation && python heat.py
 ```
+
+The tests check each claim above against the theory (orders of convergence, the von Neumann growth rate, the shadow energy, interval coverage, the gradient check). They run automatically on every push.
 
 Each script prints its numbers and saves its plot in the same folder.
 

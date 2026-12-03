@@ -218,3 +218,16 @@ export function renderJsonLd(data) {
   script.textContent = JSON.stringify(schema);
   document.head.appendChild(script);
 }
+
+/** Key results shown under the hero text. Values are plain text (no LaTeX). */
+export function renderHighlights(items = []) {
+  const box = document.getElementById('hero-highlights');
+  if (!box) return;
+  items.filter((i) => has(i.value) && has(i.label)).forEach((i) => {
+    box.appendChild(el('div', { cls: 'highlight' }, [
+      el('dt', { text: i.value }),
+      el('dd', { text: i.label }),
+    ]));
+  });
+  box.hidden = box.children.length === 0;
+}

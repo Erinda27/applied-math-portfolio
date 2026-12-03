@@ -3,7 +3,7 @@
  */
 import {
   renderLinks, renderAbout, renderEducation, renderCoursework,
-  renderProjects, renderTheses, renderSkills, renderJsonLd,
+  renderProjects, renderTheses, renderSkills, renderJsonLd, renderHighlights,
 } from './render.js';
 
 function bindText(data) {
@@ -53,6 +53,7 @@ async function init() {
     const data = await res.json();
 
     bindText(data);
+    renderHighlights(data.highlights);
     renderLinks('hero-links', data.person);
     renderLinks('contact-links', data.person);
     renderAbout(data.about);
