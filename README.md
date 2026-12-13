@@ -1,5 +1,8 @@
 # Applied Math Portfolio — Erinda Simakaj
 
+[![Tests](https://github.com/Erinda27/applied-math-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Erinda27/applied-math-portfolio/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 To see the website, run it on your computer (instructions under [The website](#the-website)).
 
 Hi, I'm Erinda. I studied Computer Mathematical Engineering at the University of Tirana (BSc and MSc), and more recently did an MSc in AI for Business at The University of Law in London.
